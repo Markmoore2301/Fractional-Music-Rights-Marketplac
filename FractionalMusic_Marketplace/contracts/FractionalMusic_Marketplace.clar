@@ -484,7 +484,6 @@
         (ok claimable-amount)
     )
 )
-
 ;; Transfer shares between users
 (define-public (transfer-shares-to
     (song-id uint)
