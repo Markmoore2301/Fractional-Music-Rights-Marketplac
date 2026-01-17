@@ -108,7 +108,6 @@
         average-share-price: uint
     }
 )
-
 ;; User portfolio statistics
 (define-map user-stats
     { user: principal }
