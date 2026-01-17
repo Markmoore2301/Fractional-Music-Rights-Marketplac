@@ -289,7 +289,6 @@
         (ok song-id)
     )
 )
-
 ;; List shares for sale on secondary market
 (define-public (list-shares-for-sale
     (song-id uint)
