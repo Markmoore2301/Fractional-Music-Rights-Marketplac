@@ -97,7 +97,6 @@
     { distribution-id: uint, claimer: principal }
     { amount-claimed: uint, claimed-at: uint }
 )
-
 ;; Song statistics
 (define-map song-stats
     { song-id: uint }
