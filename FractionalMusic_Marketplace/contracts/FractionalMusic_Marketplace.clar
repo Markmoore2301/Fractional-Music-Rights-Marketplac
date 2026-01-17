@@ -92,7 +92,6 @@
         source: (string-ascii 50)
     }
 )
-
 ;; Track claimed distributions per user per distribution
 (define-map distribution-claims
     { distribution-id: uint, claimer: principal }
